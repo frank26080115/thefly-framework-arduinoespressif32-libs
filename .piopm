@@ -1,0 +1,1 @@
+{"type": "tool", "name": "framework-arduinoespressif32-libs", "version": "5.3.0+sha.cfea4f7c98", "spec": {"owner": null, "id": null, "name": "esp32-arduino-lib-builder", "requirements": null, "uri": "https://github.com/espressif/esp32-arduino-lib-builder/releases/download/idf-release_v5.3/esp32-arduino-libs-idf-release_v5.3-cfea4f7c-v1.zip"}}
